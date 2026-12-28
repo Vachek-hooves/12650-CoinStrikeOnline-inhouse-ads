@@ -22,6 +22,7 @@ Place campaign images in `media/` and list the campaigns in the `creatives` arra
 | `image_url` | An absolute HTTPS URL for an image or banner |
 | `media_url` | An absolute HTTPS URL for a video |
 | `title`, `body`, `cta_text` | Player-facing copy |
+| `artwork_cta` | Optional for full-screen images with a button drawn into the artwork. Set `center_y` to the vertical center and `width` to the button width as fractions of the image. The tap area is centered horizontally. |
 | `bundle_id` | The promoted Android app's application ID |
 | `store_url` | The approved store destination, if supplied separately |
 | `weight` | A positive integer used for selection |
