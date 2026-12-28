@@ -4,11 +4,15 @@ Project 12650 uses this feed for banners, interstitials, and rewarded placements
 
 [Live ad configuration](https://vachek-hooves.github.io/12650-CoinStrikeOnline-inhouse-ads/config.json)
 
-GitHub Pages publishes the root of `main`. Updates to the feed and eligible campaigns are picked up when the app next refreshes its ad config.
+GitHub Pages publishes the root of `main`. After GitHub Pages publishes an update, fully close and reopen the app while online to fetch the latest config.
 
 ## Campaign setup
 
-Add approved assets to `media/` and add the campaign to the `creatives` array in `config.json`. The feed starts with an empty array.
+The three `real_coin_fullscreen_*` creatives run between spins and in rewarded placements. The bottom banner is off. To turn it back on, set `placements` to `["banner"]` on `coin_strike_lightning_fruit_banner`.
+
+To change the promoted app, update both `store_url` and `bundle_id` on each creative for the campaign. Android opens the Play Store listing for `bundle_id` first and uses `store_url` as the fallback.
+
+Place campaign images in `media/` and list the campaigns in the `creatives` array in `config.json`.
 
 | Field | Value |
 | --- | --- |

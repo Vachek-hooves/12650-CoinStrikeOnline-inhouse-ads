@@ -5,5 +5,67 @@
   "interstitial_min_interval_ms": 0,
   "interstitial_min_watch_ms": 5000,
   "rewarded_min_watch_ms": 15000,
-  "creatives": []
+  "creatives": [
+    {
+      "id": "coin_strike_lightning_fruit_banner",
+      "format": "image",
+      "placements": [],
+      "image_url": "https://vachek-hooves.github.io/12650-CoinStrikeOnline-inhouse-ads/media/coin_strike_lightning_fruit_banner.png",
+      "icon_url": "",
+      "title": "Real COlN",
+      "body": "Opens Real COlN on Google Play",
+      "cta_text": "OPEN REAL COlN",
+      "bundle_id": "com.tracelab.delayline",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tracelab.delayline",
+      "weight": 1
+    },
+    {
+      "id": "real_coin_fullscreen_1",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/12650-CoinStrikeOnline-inhouse-ads/media/full_screen_11498_1.png",
+      "icon_url": "",
+      "title": "Real COlN",
+      "body": "Opens Real COlN on Google Play",
+      "cta_text": "OPEN REAL COlN",
+      "bundle_id": "com.tracelab.delayline",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tracelab.delayline",
+      "weight": 1
+    },
+    {
+      "id": "real_coin_fullscreen_2",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/12650-CoinStrikeOnline-inhouse-ads/media/full_screen_11498_2.png",
+      "icon_url": "",
+      "title": "Real COlN",
+      "body": "Opens Real COlN on Google Play",
+      "cta_text": "OPEN REAL COlN",
+      "bundle_id": "com.tracelab.delayline",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tracelab.delayline",
+      "weight": 1
+    },
+    {
+      "id": "real_coin_fullscreen_3",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/12650-CoinStrikeOnline-inhouse-ads/media/full_screen_11498_3.png",
+      "icon_url": "",
+      "title": "Real COlN",
+      "body": "Opens Real COlN on Google Play",
+      "cta_text": "OPEN REAL COlN",
+      "bundle_id": "com.tracelab.delayline",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tracelab.delayline",
+      "weight": 1
+    }
+  ]
 }
